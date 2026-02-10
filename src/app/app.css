@@ -1,0 +1,26 @@
+main {
+    display: grid;
+    min-height: 100dvh;
+    grid-template-rows: auto 1fr auto;
+}
+
+nav>ul {
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+
+nav {
+    border-bottom: 5px solid linear-gradient(45deg, #7D82CE, #A448CE);
+}
+
+.centro {
+    background: #DDFBFF;
+    background: radial-gradient(at center, #DDFBFF, #BFCFEA);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+    padding: 0;
+}

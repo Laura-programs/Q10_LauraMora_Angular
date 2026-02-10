@@ -1,0 +1,38 @@
+<div class="caja">
+  <h1>Mostrando personaje</h1>
+
+  @if(loading) {
+  <div>Cargando</div>
+  } @if (error) {
+  <div>{{error}}</div>
+  }
+  <div>
+    <h2>{{rickData1.name}}</h2>
+    <img [src]="rickData1.image" />
+    <p>Especie: {{rickData1.species}}</p>
+  </div>
+
+  <div>
+    <h2>{{rickData2.name}}</h2>
+    <img [src]="rickData2.image" />
+    <p>Especie: {{rickData2.species}}</p>
+  </div>
+
+  <div>
+    <h2>{{rickData3.name}}</h2>
+    <img [src]="rickData3.image" />
+    <p>Especie: {{rickData3.species}}</p>
+  </div>
+
+  <div>
+    <h2>{{rickData4.name}}</h2>
+    <img [src]="rickData4.image" />
+    <p>Especie: {{rickData4.species}}</p>
+  </div>
+
+  <div>
+    <h2>{{rickData5.name}}</h2>
+    <img [src]="rickData5.image" />
+    <p>Especie: {{rickData5.species}}</p>
+  </div>
+</div>

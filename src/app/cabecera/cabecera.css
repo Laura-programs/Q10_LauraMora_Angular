@@ -1,0 +1,7 @@
+header {
+    background: #7D82CE;
+    background: linear-gradient(45deg, #7D82CE, #A448CE);
+    text-align: center;
+    position: sticky;
+    top: 0;
+}

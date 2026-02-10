@@ -1,0 +1,27 @@
+<div class="caja">
+    <h3>Nuevo envío de información</h3>
+    <form [formGroup]="formulario" (ngSubmit)="enviar()">
+        <label for="titulo">Título:</label>
+        <input type="text" name="titulo" id="titulo" formControlName="titulo">
+        @if (formulario.get("nombre")?.invalid && formulario.get("nombre")?.touched) {
+            <p>El título es obligatorio</p>
+        }
+        <label for="contenido">Contenido:</label>
+        <input type="text" name="contenido" id="contenido" formControlName="contenido">
+        @if(formulario.get("contenido")?.invalid && formulario.get("contenido")?.touched) {
+            <p>El contenido es obligatorio</p>
+        }
+        <label for="userID">ID de usuario:</label>
+        <input type="number" name="userID" id="userID" formControlName="userID">
+        @if (formulario.get("userID")?.invalid && formulario.get("userID")?.touched) {
+            <p>El ID de usuario es obligatorio</p>
+        }
+
+        <div role="button">
+            <button id="crear" type="submit" [disabled]="!formulario.valid">Enviar</button>
+            <button id="limpiar" type="reset">Limpiar</button>
+        </div>
+    </form>
+
+    <p>ID de respuesta: {{respuesta.id}}</p>
+</div>
